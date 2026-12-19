@@ -1,15 +1,14 @@
-# Virtual environment
+# Python
 venv/
-.venv/
-
-# Python cache
 __pycache__/
 *.pyc
 
-# Jupyter checkpoints
-.ipynb_checkpoints/
+# Node
+node_modules/
 
-# Environment variables
+# Environment variables and secrets
 .env
+**/.env
 
-# Model files (we can decide later which trained models to track)
+# Editor
+.vscode/
